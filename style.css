@@ -1,0 +1,87 @@
+.Container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("https://mphclub.com/wp-content/uploads/2025/12/red-on-ferrari-sf90-rental-profile-view-mph-club-rszd.webp") no-repeat center center;
+    background-size: cover;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.logo {
+    width: 80px;
+    display: block;
+    margin: auto;
+}
+
+.contenedor {
+    width: 80%;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+}
+
+h1::first-letter {
+    font-size: 40px;
+}
+
+h1::before {
+    content: "🏎️ ";
+}
+
+h1::after {
+    content: "🏎️";
+}
+
+ul li:first-child {
+    color: red;
+}
+
+ol li:last-child {
+    color: darkred;
+}
+
+.menu li:hover {
+    background: lightgray;
+}
+
+input:focus {
+    border: 2px solid red;
+} 
+
+
+#Formulario input[type = "submit"]:hover{
+    transition-property: background-color; 
+    transition-duration: 0.8s; 
+    transition-timing-function: ease-in-out ; 
+    
+    transition-delay: 0.5s; 
+
+    background-color: rgb(255, 0, 0);
+    color:brown;
+ }
+img {
+    width: 200px;
+    margin: 15px;
+}
+.rotacion1 {
+    transform: rotate(15deg);
+}
+.rotacion2 {
+    transform: rotate(-15deg);
+}
+.escala1 {
+    transform: scale(1.3);
+}
+
+.escala2 {
+    transform: scale(0.8);
+}
